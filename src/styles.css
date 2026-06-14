@@ -1,0 +1,47 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-dark: var(--dark);
+  --color-light: var(--light);
+  --color-mint: var(--mint);
+  --color-muted-fg: var(--muted-fg);
+  --color-muted-fg-dark: var(--muted-fg-dark);
+  --color-card: var(--background);
+  --color-card-foreground: var(--foreground);
+  --color-primary: var(--mint);
+  --color-primary-foreground: var(--dark);
+  --color-border: rgba(45, 40, 24, 0.18);
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo", "Inter", sans-serif;
+}
+
+:root {
+  --dark: #2d2818;
+  --light: #f3f8d8;
+  --mint: #d4f5a8;
+  --background: #f3f8d8;
+  --foreground: #2d2818;
+  --muted-fg: rgba(45, 40, 24, 0.55);
+  --muted-fg-dark: rgba(243, 248, 216, 0.55);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .font-display {
+    font-family: "Archivo", "Inter Tight", "Inter", sans-serif;
+    font-stretch: 125%;
+    letter-spacing: -0.02em;
+  }
+}
